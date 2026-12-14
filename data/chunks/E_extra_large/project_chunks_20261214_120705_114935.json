@@ -1,0 +1,14 @@
+[
+    {
+        "document_id": "DOC_0A64C475C3D7",
+        "chunk_id": "DOC_0A64C475C3D7_CH001",
+        "source": "project.txt",
+        "text": "Project Alpha is a sample initiative to replace the company project tracking portal. The project manager must receive sponsor approval before the team begins implementation. The planned delivery window is April through September. The team includes a project manager, two software engineers, a quality analyst, and a business representative. The"
+    },
+    {
+        "document_id": "DOC_0A64C475C3D7",
+        "chunk_id": "DOC_0A64C475C3D7_CH002",
+        "source": "project.txt",
+        "text": "software engineers, a quality analyst, and a business representative. The approved budget is 180000 dollars. Weekly status updates should record completed work, upcoming milestones, risks, and decisions. A release candidate must pass user acceptance testing before production deployment."
+    }
+]

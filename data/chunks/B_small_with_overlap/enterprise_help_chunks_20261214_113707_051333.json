@@ -1,0 +1,554 @@
+[
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH001",
+        "source": "enterprise_help.txt",
+        "text": "# Enterprise Portfolio Management | Product Help *Product: Portfolio360 | Version 1.0 | Knowledge Base*"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH002",
+        "source": "enterprise_help.txt",
+        "text": "Version 1.0 | Knowledge Base* ## 1. Project Management Create, plan, track and manage projects"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH003",
+        "source": "enterprise_help.txt",
+        "text": "plan, track and manage projects throughout their lifecycle. **Navigation:** Projects > All Projects > New"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH004",
+        "source": "enterprise_help.txt",
+        "text": "> All Projects > New Project **Create a project:** 1. Click New Project. 2. Enter"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH005",
+        "source": "enterprise_help.txt",
+        "text": "Click New Project. 2. Enter the project name, description, owner and portfolio. 3. Specify planned"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH006",
+        "source": "enterprise_help.txt",
+        "text": "and portfolio. 3. Specify planned start and finish dates. 4. Select a project template. 5."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH007",
+        "source": "enterprise_help.txt",
+        "text": "Select a project template. 5. Click Save. **Business rules:** - Project name and owner are"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH008",
+        "source": "enterprise_help.txt",
+        "text": "Project name and owner are mandatory. - Finish date cannot precede the start date. -"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH009",
+        "source": "enterprise_help.txt",
+        "text": "precede the start date. - New projects are created in Draft status. - Lifecycle: Draft"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH010",
+        "source": "enterprise_help.txt",
+        "text": "Draft status. - Lifecycle: Draft → Proposed → Approved → In Progress → Completed. -"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH011",
+        "source": "enterprise_help.txt",
+        "text": "In Progress → Completed. - Only project managers and administrators can delete draft projects. -"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH012",
+        "source": "enterprise_help.txt",
+        "text": "can delete draft projects. - Approved projects must be cancelled or archived rather than deleted."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH013",
+        "source": "enterprise_help.txt",
+        "text": "or archived rather than deleted. ## 2. Portfolio Management Organize projects and investments according to"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH014",
+        "source": "enterprise_help.txt",
+        "text": "projects and investments according to strategic business objectives. **Navigation:** Portfolios > Manage Portfolios **Create a"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH015",
+        "source": "enterprise_help.txt",
+        "text": "> Manage Portfolios **Create a portfolio:** 1. Click New Portfolio. 2. Enter the portfolio name"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH016",
+        "source": "enterprise_help.txt",
+        "text": "2. Enter the portfolio name and assign a portfolio manager. 3. Define strategic objectives and"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH017",
+        "source": "enterprise_help.txt",
+        "text": "3. Define strategic objectives and budget limits. 4. Add existing projects or proposed investments. 5."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH018",
+        "source": "enterprise_help.txt",
+        "text": "projects or proposed investments. 5. Save the portfolio. **Business rules:** - A project can belong"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH019",
+        "source": "enterprise_help.txt",
+        "text": "- A project can belong to only one primary portfolio. - Portfolio managers can prioritize"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH020",
+        "source": "enterprise_help.txt",
+        "text": "- Portfolio managers can prioritize investments. - Portfolio health is calculated using project schedule, cost"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH021",
+        "source": "enterprise_help.txt",
+        "text": "calculated using project schedule, cost and risk indicators. - Only approved investments contribute to committed"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH022",
+        "source": "enterprise_help.txt",
+        "text": "approved investments contribute to committed portfolio spending. ## 3. Resource Management Manage resource availability, capacity,"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH023",
+        "source": "enterprise_help.txt",
+        "text": "Management Manage resource availability, capacity, demand and allocation. **Navigation:** Resources > Resource Planning **Allocate a"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH024",
+        "source": "enterprise_help.txt",
+        "text": "> Resource Planning **Allocate a resource:** 1. Select a project. 2. Open the Resource Plan."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH025",
+        "source": "enterprise_help.txt",
+        "text": "2. Open the Resource Plan. 3. Search for a resource by name, role or skill."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH026",
+        "source": "enterprise_help.txt",
+        "text": "by name, role or skill. 4. Enter allocation percentage and allocation dates. 5. Submit the"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH027",
+        "source": "enterprise_help.txt",
+        "text": "allocation dates. 5. Submit the allocation request. **Business rules:** - Standard resource capacity is 40"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH028",
+        "source": "enterprise_help.txt",
+        "text": "Standard resource capacity is 40 hours per week. - Allocations exceeding 100% generate an overallocation"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH029",
+        "source": "enterprise_help.txt",
+        "text": "exceeding 100% generate an overallocation warning. - Resource managers approve or reject allocation requests. -"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH030",
+        "source": "enterprise_help.txt",
+        "text": "or reject allocation requests. - Pending requests contribute to resource demand but not confirmed allocation."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH031",
+        "source": "enterprise_help.txt",
+        "text": "demand but not confirmed allocation. - Approved leave reduces available resource capacity. ## 4. Financial"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH032",
+        "source": "enterprise_help.txt",
+        "text": "resource capacity. ## 4. Financial Planning Manage project budgets, forecasts, actual costs and financial performance."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH033",
+        "source": "enterprise_help.txt",
+        "text": "actual costs and financial performance. **Navigation:** Projects > Select Project > Financials **Create a financial"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH034",
+        "source": "enterprise_help.txt",
+        "text": "> Financials **Create a financial plan:** 1. Select the financial year. 2. Add capital expenditure"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH035",
+        "source": "enterprise_help.txt",
+        "text": "year. 2. Add capital expenditure (CAPEX) and operational expenditure (OPEX). 3. Enter monthly planned costs."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH036",
+        "source": "enterprise_help.txt",
+        "text": "3. Enter monthly planned costs. 4. Submit the budget for approval. 5. Update forecasts as"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH037",
+        "source": "enterprise_help.txt",
+        "text": "approval. 5. Update forecasts as project estimates change. **Financial calculations:** - Total Budget = CAPEX"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH038",
+        "source": "enterprise_help.txt",
+        "text": "- Total Budget = CAPEX + OPEX - Estimate at Completion (EAC) = Actual Cost"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH039",
+        "source": "enterprise_help.txt",
+        "text": "Completion (EAC) = Actual Cost + Estimate to Complete - Budget Variance = Approved Budget"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH040",
+        "source": "enterprise_help.txt",
+        "text": "Budget Variance = Approved Budget − EAC - Negative budget variance indicates projected overspending. **Business"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH041",
+        "source": "enterprise_help.txt",
+        "text": "variance indicates projected overspending. **Business rules:** - Only finance managers can approve budgets. - Closed"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH042",
+        "source": "enterprise_help.txt",
+        "text": "can approve budgets. - Closed financial periods cannot be modified. - Forecast changes do not"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH043",
+        "source": "enterprise_help.txt",
+        "text": "- Forecast changes do not automatically modify the approved budget. ## 5. Demand and Investment"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH044",
+        "source": "enterprise_help.txt",
+        "text": "## 5. Demand and Investment Management Capture, evaluate and prioritize new business initiatives. **Navigation:** Investments"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH045",
+        "source": "enterprise_help.txt",
+        "text": "new business initiatives. **Navigation:** Investments > Demand Management > New Request Enter the business justification,"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH046",
+        "source": "enterprise_help.txt",
+        "text": "Request Enter the business justification, estimated cost, expected benefits, strategic alignment and requested delivery date."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH047",
+        "source": "enterprise_help.txt",
+        "text": "alignment and requested delivery date. Submit the request for review. **Approval workflow:** Submitted → Under"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH048",
+        "source": "enterprise_help.txt",
+        "text": "**Approval workflow:** Submitted → Under Review → Approved / Rejected / Deferred Approved investment requests"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH049",
+        "source": "enterprise_help.txt",
+        "text": "/ Deferred Approved investment requests can be converted into projects. Rejected requests require a rejection"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH050",
+        "source": "enterprise_help.txt",
+        "text": "Rejected requests require a rejection reason. ## 6. Timesheet Management **Navigation:** My Work > Timesheets"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH051",
+        "source": "enterprise_help.txt",
+        "text": "**Navigation:** My Work > Timesheets Select the reporting week, add assigned project tasks, enter actual"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH052",
+        "source": "enterprise_help.txt",
+        "text": "assigned project tasks, enter actual hours and submit the timesheet. - Submitted timesheets are routed"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH053",
+        "source": "enterprise_help.txt",
+        "text": "- Submitted timesheets are routed to the designated approver. - Approved timesheets are locked. -"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH054",
+        "source": "enterprise_help.txt",
+        "text": "Approved timesheets are locked. - Rejected timesheets can be corrected and resubmitted. - Approved project"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH055",
+        "source": "enterprise_help.txt",
+        "text": "and resubmitted. - Approved project hours contribute to actual effort and labor costs. ## 7."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH056",
+        "source": "enterprise_help.txt",
+        "text": "and labor costs. ## 7. Risk and Issue Management **Navigation:** Projects > Select Project >"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH057",
+        "source": "enterprise_help.txt",
+        "text": "Projects > Select Project > Risks and Issues Create a risk or issue by entering"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH058",
+        "source": "enterprise_help.txt",
+        "text": "risk or issue by entering its description, owner, severity, probability and mitigation plan, as applicable."
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH059",
+        "source": "enterprise_help.txt",
+        "text": "and mitigation plan, as applicable. **Risk Score = Probability × Impact** Both probability and impact"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH060",
+        "source": "enterprise_help.txt",
+        "text": "Impact** Both probability and impact use a scale of 1–5. | Risk score | Classification"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH061",
+        "source": "enterprise_help.txt",
+        "text": "| Risk score | Classification | |---|---| | 1–5 | Low | | 6–14 |"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH062",
+        "source": "enterprise_help.txt",
+        "text": "Low | | 6–14 | Medium | | 15–25 | High | High-severity open risks"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH063",
+        "source": "enterprise_help.txt",
+        "text": "High | High-severity open risks contribute to project health calculations. ## 8. Dashboards and Reporting"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH064",
+        "source": "enterprise_help.txt",
+        "text": "## 8. Dashboards and Reporting **Navigation:** Analytics > Dashboards Available reports include: - Portfolio Health"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH065",
+        "source": "enterprise_help.txt",
+        "text": "reports include: - Portfolio Health Summary - Project Status Report - Resource Capacity vs. Demand"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH066",
+        "source": "enterprise_help.txt",
+        "text": "- Resource Capacity vs. Demand - Resource Overallocation Report - Budget vs. Actual Cost -"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH067",
+        "source": "enterprise_help.txt",
+        "text": "Budget vs. Actual Cost - Investment Prioritization - Risk and Issue Summary Reports support filtering"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH068",
+        "source": "enterprise_help.txt",
+        "text": "Issue Summary Reports support filtering by portfolio, project, owner, status and reporting period. Users can"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH069",
+        "source": "enterprise_help.txt",
+        "text": "and reporting period. Users can export authorized report data in CSV format. ## 9. Roles"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH070",
+        "source": "enterprise_help.txt",
+        "text": "CSV format. ## 9. Roles and Permissions | Role | Primary permissions | |---|---| |"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH071",
+        "source": "enterprise_help.txt",
+        "text": "Primary permissions | |---|---| | Administrator | System configuration and user management | | Portfolio"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH072",
+        "source": "enterprise_help.txt",
+        "text": "user management | | Portfolio Manager | Manage portfolios and prioritize investments | | Project"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH073",
+        "source": "enterprise_help.txt",
+        "text": "prioritize investments | | Project Manager | Manage assigned projects and submit budgets | |"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH074",
+        "source": "enterprise_help.txt",
+        "text": "and submit budgets | | Resource Manager | Approve resource allocations | | Finance Manager"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH075",
+        "source": "enterprise_help.txt",
+        "text": "allocations | | Finance Manager | Approve budgets and manage financial periods | | Team"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH076",
+        "source": "enterprise_help.txt",
+        "text": "financial periods | | Team Member | Update assigned tasks and submit timesheets | |"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH077",
+        "source": "enterprise_help.txt",
+        "text": "and submit timesheets | | Executive Viewer | Read-only access to authorized dashboards | Users"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH078",
+        "source": "enterprise_help.txt",
+        "text": "to authorized dashboards | Users may hold multiple roles. Access to project and portfolio data"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH079",
+        "source": "enterprise_help.txt",
+        "text": "to project and portfolio data is additionally restricted by object-level permissions. ## 10. Troubleshooting and"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH080",
+        "source": "enterprise_help.txt",
+        "text": "permissions. ## 10. Troubleshooting and FAQs **Why can't I delete a project?** Only draft projects"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH081",
+        "source": "enterprise_help.txt",
+        "text": "a project?** Only draft projects can be deleted by authorized users. Approved projects must be"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH082",
+        "source": "enterprise_help.txt",
+        "text": "users. Approved projects must be cancelled or archived. **Why is my resource overallocated?** Combined confirmed"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH083",
+        "source": "enterprise_help.txt",
+        "text": "my resource overallocated?** Combined confirmed allocations exceed the resource's available capacity. **Why can't I edit"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH084",
+        "source": "enterprise_help.txt",
+        "text": "capacity. **Why can't I edit actual costs?** The financial period may be closed, or you"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH085",
+        "source": "enterprise_help.txt",
+        "text": "may be closed, or you may lack the required permissions. **Does changing a forecast change"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH086",
+        "source": "enterprise_help.txt",
+        "text": "**Does changing a forecast change the approved budget?** No. Forecasts and approved budgets are maintained"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH087",
+        "source": "enterprise_help.txt",
+        "text": "and approved budgets are maintained separately. **Why is a project missing from my dashboard?** Check"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH088",
+        "source": "enterprise_help.txt",
+        "text": "missing from my dashboard?** Check dashboard filters, project status and your object-level permissions. **Can I"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH089",
+        "source": "enterprise_help.txt",
+        "text": "your object-level permissions. **Can I modify an approved timesheet?** No. An authorized approver must reopen"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH090",
+        "source": "enterprise_help.txt",
+        "text": "An authorized approver must reopen it before corrections can be made. --- *Disclaimer: Portfolio360 is"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH091",
+        "source": "enterprise_help.txt",
+        "text": "made. --- *Disclaimer: Portfolio360 is a fictional enterprise application. This documentation is intended for AI,"
+    },
+    {
+        "document_id": "DOC_308F6655D4D4",
+        "chunk_id": "DOC_308F6655D4D4_CH092",
+        "source": "enterprise_help.txt",
+        "text": "documentation is intended for AI, RAG and software quality engineering practice.*"
+    }
+]

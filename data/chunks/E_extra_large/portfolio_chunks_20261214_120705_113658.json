@@ -1,0 +1,14 @@
+[
+    {
+        "document_id": "DOC_0B162524BDAC",
+        "chunk_id": "DOC_0B162524BDAC_CH001",
+        "source": "portfolio.txt",
+        "text": "The Digital Operations Portfolio contains projects that improve internal business systems. The portfolio manager reviews strategic alignment, expected benefits, delivery risk, and total cost before prioritizing investments. The annual planning budget is 750000 dollars. Each project must name an accountable owner and provide a measurable outcome. Portfolio reviews take place"
+    },
+    {
+        "document_id": "DOC_0B162524BDAC",
+        "chunk_id": "DOC_0B162524BDAC_CH002",
+        "source": "portfolio.txt",
+        "text": "owner and provide a measurable outcome. Portfolio reviews take place at the end of each quarter. Projects with a forecast overspend require a recovery plan and finance review. New investment requests remain in proposed status until the steering committee approves them."
+    }
+]
