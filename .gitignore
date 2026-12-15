@@ -1,26 +1,27 @@
-# Python cache
+# Python
 __pycache__/
-*.pyc
-.pytest_cache/
+*.py[cod]
+*$py.class
 
 # Virtual environments
 .venv/
 venv/
+env/
 
-# IDE settings
+# Editors
 .vscode/
 .idea/
 
-# Generated output
+# Generated data and reports
+data/chunks/
 data/output/
-
-# Credentials and secrets
-.env
-.env.*
-*.pem
-
-# Test reports
+.pytest_cache/
 .coverage
 htmlcov/
 allure-results/
 allure-report/
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
