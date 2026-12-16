@@ -24,7 +24,8 @@ enterprise_rag_evaluation/
 ├── evaluations/
 │   └── evaluate_chunking.py   # Batch chunking configurations
 ├── src/
-│   └── chunking.py            # Chunking and JSON output implementation
+│   ├── chunking.py            # Chunking and JSON output implementation
+│   └── embeddings.py          # Chunk loading and embedding generation
 ├── tests/                     # pytest and unittest coverage
 ├── .gitignore
 └── README.md
@@ -33,26 +34,27 @@ enterprise_rag_evaluation/
 ## Requirements
 
 - Python 3.9 or newer
+- `sentence-transformers` for generating embeddings
 - `pytest` for running the test suite
 
-No third-party packages are required by the application itself.
+The first embedding run may download the configured model if it is not already cached.
 
 ## Setup
 
 From the repository root:
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+python -m venv rag_evaluations
+.\rag_evaluations\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install pytest
+python -m pip install -r requirement.txt
 ```
 
 If PowerShell blocks virtual environment activation, allow scripts for the current session:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
+.\rag_evaluations\Scripts\Activate.ps1
 ```
 
 ## Usage
@@ -83,6 +85,28 @@ Each configuration writes to its own subdirectory under `data/chunks`:
 | D | 30 words | 5 words | `data/chunks/D_large/` |
 | E | 50 words | 10 words | `data/chunks/E_extra_large/` |
 
+### Generate embeddings from a chunk file
+
+Run the embedding command with a chunk JSON file:
+
+```powershell
+python src/embeddings.py data/chunks/enterprise_help_chunks_20261214_111543_942606.json
+```
+
+Or call the function from Python:
+
+```python
+from src.embeddings import embed_chunk_file
+
+embedding_file = embed_chunk_file(
+  "data/chunks/enterprise_help_chunks_20261214_111543_942606.json",
+  batch_size=32,
+)
+print(embedding_file)
+```
+
+The output JSON is written under `data/embeddings/` by default. Each record retains its chunk metadata and adds `chunk_word_count`, `embedding_model`, and a normalized `embedding` vector. New chunking outputs include the configured `chunk_size`; older files without it remain readable and still provide the actual word count.
+
 ### Use the chunking API
 
 ```python
@@ -111,6 +135,7 @@ Each JSON file contains a list of records:
   "document_id": "DOC_123456789ABC",
   "chunk_id": "DOC_123456789ABC_CH001",
   "source": "enterprise_manual.txt",
+  "chunk_size": 30,
   "text": "The chunk text is stored here."
 }
 ```
@@ -118,6 +143,7 @@ Each JSON file contains a list of records:
 - `document_id` is a stable 12-character hash derived from the source filename.
 - `chunk_id` combines the document ID and a three-digit, one-based chunk sequence.
 - `source` is the original input filename.
+- `chunk_size` is the configured maximum chunk size in words.
 - `text` contains the chunk content.
 
 ## Validation

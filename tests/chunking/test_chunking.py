@@ -31,6 +31,7 @@ class ChunkTextTests(unittest.TestCase):
             "chunk_id": f"{records[0]['document_id']}_CH001",
             "document_id": records[0]["document_id"],
             "source": "sample.txt",
+            "chunk_size": 2,
             "text": "one two",
         })
         self.assertEqual(records[1]["chunk_id"], f"{records[0]['document_id']}_CH002")

@@ -14,9 +14,10 @@ def test_chunk_records_contain_expected_metadata_fields():
 
     assert records
     assert all(
-        set(record) == {"document_id", "chunk_id", "source", "text"}
+        set(record) == {"document_id", "chunk_id", "source", "chunk_size", "text"}
         for record in records
     )
+    assert all(record["chunk_size"] == 2 for record in records)
     logger.info("All chunk records contain the expected metadata fields")
 
 

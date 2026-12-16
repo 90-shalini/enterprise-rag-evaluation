@@ -7,6 +7,7 @@ __pycache__/
 .venv/
 venv/
 env/
+rag_evaluations/
 
 # Editors
 .vscode/
@@ -15,6 +16,7 @@ env/
 # Generated data and reports
 data/chunks/
 data/output/
+data/embeddings/
 .pytest_cache/
 .coverage
 htmlcov/

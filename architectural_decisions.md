@@ -28,7 +28,7 @@ This document records decisions reflected in the current implementation. These a
 
 **Context:** Generated chunks need to be attributable to their original source and ordered within that source when consumed by downstream experiments.
 
-**Decision:** Include `document_id`, `chunk_id`, `source`, and `text` on every record. Derive the document ID from the source filename and form chunk IDs from that ID and a sequential number.
+**Decision:** Include `document_id`, `chunk_id`, `source`, `chunk_size`, and `text` on every record. Derive the document ID from the source filename and form chunk IDs from that ID and a sequential number.
 
 **Consequences:** IDs are stable for the same source filename and chunk ordering. They are not content-addressed: updating a document without renaming it retains the document ID, while chunk IDs may refer to different text after regeneration. Consumers should treat output files as run artifacts, not as a global ID registry.
 

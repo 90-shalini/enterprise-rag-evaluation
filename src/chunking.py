@@ -60,7 +60,7 @@ def build_chunk_records(text, source_name, size=30, overlap=5):
 
     Returns:
         A list of dictionaries containing ``document_id``, ``chunk_id``,
-        ``source``, and ``text`` fields.
+        ``source``, ``chunk_size``, and ``text`` fields.
 
     Raises:
         TypeError: If text, source name, or configuration types are invalid.
@@ -88,6 +88,7 @@ def build_chunk_records(text, source_name, size=30, overlap=5):
             "document_id": document_id,
             "chunk_id": f"{document_id}_CH{i + 1:03d}",
             "source": source_name,
+            "chunk_size": size,
             "text": chunk,
         }
         for i, chunk in enumerate(chunk_text(text, size=size, overlap=overlap))

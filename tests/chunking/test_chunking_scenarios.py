@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 
 def test_no_content_is_lost_during_chunking():
     logger.info("Checking that chunking preserves source document content")
-    project_dir = Path(__file__).resolve().parents[1]
+    project_dir = Path(__file__).resolve().parents[2]
     source_text = (project_dir / "data" / "input" / "enterprise_help.txt").read_text(
         encoding="utf-8"
     )
